@@ -1,0 +1,97 @@
+<p align="center">
+  <a href="https://datafor.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/datafor-dev/.github/main/profile/datafor-logo-on-dark.svg">
+      <img src="https://raw.githubusercontent.com/datafor-dev/.github/main/profile/datafor-logo.svg" alt="datafor.dev" height="64">
+    </picture>
+  </a>
+</p>
+
+<h3 align="center">Stop writing scrapers. 2,500+ are ready for your agent.</h3>
+
+<p align="center">
+  datafor.dev is a web data API and MCP server for AI agents: 2,500+ ready-made scrapers, search results and keyword data behind one API key.
+</p>
+
+<p align="center">
+  <a href="https://app.datafor.dev"><img src="https://img.shields.io/badge/Start%20free-no%20card-2ea44f?style=for-the-badge" alt="Start free"></a>
+  <a href="https://datafor.dev/docs"><img src="https://img.shields.io/badge/Docs-datafor.dev-0a1730?style=for-the-badge" alt="Docs"></a>
+  <a href="https://github.com/datafor-dev/datafor-mcp"><img src="https://img.shields.io/badge/MCP-server-6f42c1?style=for-the-badge" alt="MCP server"></a>
+  <a href="https://github.com/datafor-dev/catalogs"><img src="https://img.shields.io/badge/Catalogs-2%2C500%2B%20APIs-1d6fa5?style=for-the-badge" alt="Catalogs"></a>
+</p>
+
+---
+
+## Why datafor.dev
+
+Generic extraction tools try to read any page with one model, and proxy providers return raw HTML that you still have to parse. datafor.dev provides site-specific scrapers with fixed schemas, so an agent gets the same fields every time.
+
+Ask in plain language through the MCP server, or call one REST endpoint from your code. Only requests that return data are billed, and failed requests are refunded automatically.
+
+## Who it's for
+
+| You are… | What you get | Start with |
+|---|---|---|
+| 🔎 **An SEO analyst** | Live Google rankings by country, shopping ads and product cards, long-tail keyword ideas from autocomplete | [SERP API](https://datafor.dev/products/serp-api) |
+| 📣 **A digital marketer** | Competitor pages as clean Markdown, keyword demand by market, what Google shows for your topics | [Market research](https://datafor.dev/use-cases/market-research) |
+| 🛒 **A marketplace seller** on Amazon or Trendyol | Search results with prices and ratings, every seller's price for a product, a store's full product list | [Trendyol API](https://datafor.dev/products/trendyol-api) · [Amazon API](https://datafor.dev/products/amazon-tr-api) |
+| 🎯 **A Google Ads advertiser** | Keyword Planner volumes, competition, CPC bid ranges and 12-month trends without an Ads account | [Keyword Planner](https://datafor.dev/products/keyword-planner) |
+| 📊 **Tracking competitors' products** | Product lists, prices, sizes, stock and new arrivals from Shopify stores, Inditex brands and brand sites | [Price monitoring](https://datafor.dev/use-cases/price-monitoring) |
+| 🗂️ **Building on a specific site** | 2,500+ ready-made APIs across 900+ brand and country catalogs: fashion, retail, e-commerce, travel, automotive, EV charging, grocery | [Catalogs](https://github.com/datafor-dev/catalogs) |
+| 🖼️ **Showing company logos** | Any company's logo from its domain or name, as an image URL for an `<img>` tag, at no credit cost | [Logo API](https://datafor.dev/products/logo-api) |
+
+## What runs today
+
+| | |
+|---|---|
+| **Google SERP** | Organic results, shopping ads and product cards as JSON, by country and language |
+| **Keyword data** | Google Ads Keyword Planner numbers and autocomplete suggestions, one or two levels deep |
+| **Any page to Markdown** | Clean Markdown or HTML, links, images or a screenshot, from a chosen country or as a phone |
+| **Marketplaces** | Amazon in 23 countries, Trendyol search, stores and seller offers |
+| **Stores and brands** | Any Shopify store's catalog; Bershka, Pull&Bear, Stradivarius, Massimo Dutti, Oysho and Lefties by country |
+| **Brand catalogs** | Live catalogs run today; every other catalog is on the roadmap and built in order of demand. [Ask for one](https://datafor.dev/contact). |
+| **Logo API** | Logos by domain, URL or company name, cached and resized |
+| **MCP server** | Remote server with OAuth for Claude, ChatGPT, Cursor, VS Code and any MCP client, with credit approval before spending |
+
+## Repositories
+
+| Repository | |
+|---|---|
+| [**datafor-mcp**](https://github.com/datafor-dev/datafor-mcp) | The official MCP server. Connect `https://mcp.datafor.dev/mcp`, or run `npx -y datafor-mcp` with an API key |
+| [**catalogs**](https://github.com/datafor-dev/catalogs) | Every catalog and API, what is live today and what is on the roadmap, as a list and as JSON |
+
+Coming next: official SDKs (`pip install datafor`, `npm install datafor`), a command-line tool and agent skills for SEO, marketplace and ads workflows.
+
+## Quick start
+
+Connect your assistant (Claude Code shown; [other clients](https://datafor.dev/docs/mcp)):
+
+```bash
+claude mcp add --transport http --scope user datafor https://mcp.datafor.dev/mcp
+```
+
+Or call the API from your code ([get a key](https://app.datafor.dev/api-keys)):
+
+```bash
+curl https://api.datafor.dev/v1/run \
+  -H "x-api-key: $DATAFOR_API_KEY" \
+  -H "content-type: application/json" \
+  -d '{"script_name": "google_serp", "params": {"query": "running shoes", "country": "de"}}'
+```
+
+## Pricing
+
+Free plan, no credit card. Paid plans start at $20/month for 10,000 credits. Failed requests are refunded automatically. [See plans](https://datafor.dev/pricing)
+
+---
+
+<p align="center">
+  <a href="https://datafor.dev">Website</a> ·
+  <a href="https://datafor.dev/docs">Docs</a> ·
+  <a href="https://datafor.dev/catalogs">Catalogs</a> ·
+  <a href="https://datafor.dev/changelog">Changelog</a> ·
+  <a href="https://www.linkedin.com/company/datafor-dev">LinkedIn</a> ·
+  <a href="https://www.youtube.com/@Datafor_Dev">YouTube</a>
+</p>
+
+<p align="center"><sub>datafor.dev is an independent startup based in Tallinn, Estonia.</sub></p>

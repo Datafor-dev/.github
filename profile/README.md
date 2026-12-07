@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://datafor.dev">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/datafor-dev/.github/main/profile/datafor-logo-on-dark.svg">
-      <img src="https://raw.githubusercontent.com/datafor-dev/.github/main/profile/datafor-logo.svg" alt="datafor.dev" height="64">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Datafor-dev/.github/main/profile/datafor-logo-on-dark.svg">
+      <img src="https://raw.githubusercontent.com/Datafor-dev/.github/main/profile/datafor-logo.svg" alt="datafor.dev" height="64">
     </picture>
   </a>
 </p>
@@ -16,8 +16,8 @@
 <p align="center">
   <a href="https://app.datafor.dev"><img src="https://img.shields.io/badge/Start%20free-no%20card-2ea44f?style=for-the-badge" alt="Start free"></a>
   <a href="https://datafor.dev/docs"><img src="https://img.shields.io/badge/Docs-datafor.dev-0a1730?style=for-the-badge" alt="Docs"></a>
-  <a href="https://github.com/datafor-dev/datafor-mcp"><img src="https://img.shields.io/badge/MCP-server-6f42c1?style=for-the-badge" alt="MCP server"></a>
-  <a href="https://github.com/datafor-dev/catalogs"><img src="https://img.shields.io/badge/Catalogs-2%2C500%2B%20APIs-1d6fa5?style=for-the-badge" alt="Catalogs"></a>
+  <a href="https://github.com/Datafor-dev/datafor-mcp"><img src="https://img.shields.io/badge/MCP-server-6f42c1?style=for-the-badge" alt="MCP server"></a>
+  <a href="https://github.com/Datafor-dev/catalogs"><img src="https://img.shields.io/badge/Catalogs-2%2C500%2B%20APIs-1d6fa5?style=for-the-badge" alt="Catalogs"></a>
 </p>
 
 ---
@@ -37,7 +37,7 @@ Ask in plain language through the MCP server, or call one REST endpoint from you
 | 🛒 **A marketplace seller** on Amazon or Trendyol | Search results with prices and ratings, every seller's price for a product, a store's full product list | [Trendyol API](https://datafor.dev/products/trendyol-api) · [Amazon API](https://datafor.dev/products/amazon-tr-api) |
 | 🎯 **A Google Ads advertiser** | Keyword Planner volumes, competition, CPC bid ranges and 12-month trends without an Ads account | [Keyword Planner](https://datafor.dev/products/keyword-planner) |
 | 📊 **Tracking competitors' products** | Product lists, prices, sizes, stock and new arrivals from Shopify stores, Inditex brands and brand sites | [Price monitoring](https://datafor.dev/use-cases/price-monitoring) |
-| 🗂️ **Building on a specific site** | 2,500+ ready-made APIs across 900+ brand and country catalogs: fashion, retail, e-commerce, travel, automotive, EV charging, grocery | [Catalogs](https://github.com/datafor-dev/catalogs) |
+| 🗂️ **Building on a specific site** | 2,500+ ready-made APIs across 900+ brand and country catalogs: fashion, retail, e-commerce, travel, automotive, EV charging, grocery | [Catalogs](https://github.com/Datafor-dev/catalogs) |
 | 🖼️ **Showing company logos** | Any company's logo from its domain or name, as an image URL for an `<img>` tag, at no credit cost | [Logo API](https://datafor.dev/products/logo-api) |
 
 ## What runs today
@@ -57,10 +57,10 @@ Ask in plain language through the MCP server, or call one REST endpoint from you
 
 | Repository | |
 |---|---|
-| [**datafor-mcp**](https://github.com/datafor-dev/datafor-mcp) | The official MCP server. Connect `https://mcp.datafor.dev/mcp`, or run `npx -y datafor-mcp` with an API key |
-| [**catalogs**](https://github.com/datafor-dev/catalogs) | Every catalog and API, what is live today and what is on the roadmap, as a list and as JSON |
-
-Coming next: official SDKs (`pip install datafor`, `npm install datafor`), a command-line tool and agent skills for SEO, marketplace and ads workflows.
+| [**datafor-mcp**](https://github.com/Datafor-dev/datafor-mcp) | The official MCP server. Connect `https://mcp.datafor.dev/mcp`, or run `npx -y datafor-mcp` with an API key |
+| [**datafor-sdk**](https://github.com/Datafor-dev/datafor-sdk) | Official TypeScript and Python SDKs and the `datafor` command line, generated from the API's OpenAPI spec |
+| [**skills**](https://github.com/Datafor-dev/skills) | Agent skills for SEO research, competitor pages, marketplace sellers, Google Ads keyword plans and product tracking. Install as a Claude Code plugin: `/plugin marketplace add Datafor-dev/skills` |
+| [**catalogs**](https://github.com/Datafor-dev/catalogs) | Every catalog and API, what is live today and what is on the roadmap, as a list and as JSON |
 
 ## Quick start
 

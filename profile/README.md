@@ -36,7 +36,7 @@ Ask in plain language through the MCP server, or call one REST endpoint from you
 | 📣 **A digital marketer** | Competitor pages as clean Markdown, keyword demand by market, what Google shows for your topics | [Market research](https://datafor.dev/use-cases/market-research) |
 | 🛒 **A marketplace seller** on Amazon or Trendyol | Search results with prices and ratings, every seller's price for a product, a store's full product list | [Trendyol API](https://datafor.dev/products/trendyol-api) · [Amazon API](https://datafor.dev/products/amazon-tr-api) |
 | 🎯 **A Google Ads advertiser** | Keyword Planner volumes, competition, CPC bid ranges and 12-month trends without an Ads account | [Keyword Planner](https://datafor.dev/products/keyword-planner) |
-| 📊 **Tracking competitors' products** | Product lists, prices, sizes, stock and new arrivals from Shopify stores, Inditex brands and brand sites | [Price monitoring](https://datafor.dev/use-cases/price-monitoring) |
+| 📊 **Tracking competitors' products** | Product lists, prices, sizes, stock and new arrivals from Bershka, Pull&Bear, Kiğılı, Migros, Macrocenter and other brand sites | [Price monitoring](https://datafor.dev/use-cases/price-monitoring) |
 | 🗂️ **Building on a specific site** | 2,500+ ready-made APIs across 900+ brand and country catalogs: fashion, retail, e-commerce, travel, automotive, EV charging, grocery | [Catalogs](https://github.com/Datafor-dev/catalogs) |
 | 🖼️ **Showing company logos** | Any company's logo from its domain or name, as an image URL for an `<img>` tag, at no credit cost | [Logo API](https://datafor.dev/products/logo-api) |
 
@@ -47,8 +47,10 @@ Ask in plain language through the MCP server, or call one REST endpoint from you
 | **Google SERP** | Organic results, shopping ads and product cards as JSON, by country and language |
 | **Keyword data** | Google Ads Keyword Planner numbers and autocomplete suggestions, one or two levels deep |
 | **Any page to Markdown** | Clean Markdown or HTML, links, images or a screenshot, from a chosen country or as a phone |
-| **Marketplaces** | Amazon in 23 countries, Trendyol search, stores and seller offers |
-| **Stores and brands** | Any Shopify store's catalog; Bershka, Pull&Bear, Stradivarius, Massimo Dutti, Oysho and Lefties by country |
+| **Marketplaces** | Amazon in 23 countries (search, category, product detail, seller offers); Trendyol search, stores, seller offers and reviews |
+| **Stores and brands** | Bershka, Pull&Bear, Stradivarius, Massimo Dutti, Oysho and Lefties by country; Kiğılı, Ramsey, JB Hi-Fi and other brand stores; Migros, Macrocenter, Tazedirekt, Mion and Petimo |
+| **Car prices** | New-car price lists, models and campaigns from 29 brands' own sites (Ford, Toyota, Volkswagen, Skoda, Hyundai, Renault, Tesla, BMW…), country by country |
+| **EV charging** | Charging stations, live availability and tariffs from 18 operators (Enyakıt, Astor, Trugo, Powerdot, Electra, Ionity, Allego…) |
 | **Brand catalogs** | Live catalogs run today; every other catalog is on the roadmap and built in order of demand. [Ask for one](https://datafor.dev/contact). |
 | **Logo API** | Logos by domain, URL or company name, cached and resized |
 | **MCP server** | Remote server with OAuth for Claude, ChatGPT, Cursor, VS Code and any MCP client, with credit approval before spending |

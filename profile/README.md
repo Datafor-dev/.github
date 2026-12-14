@@ -37,7 +37,7 @@ Ask in plain language through the MCP server, or call one REST endpoint from you
 | 🛒 **A marketplace seller** on Amazon or Trendyol | Search results with prices and ratings, every seller's price for a product, a store's full product list | [Trendyol API](https://datafor.dev/products/trendyol-api) · [Amazon API](https://datafor.dev/products/amazon-api) |
 | 🎯 **A Google Ads advertiser** | Keyword Planner volumes, competition, CPC bid ranges and 12-month trends without an Ads account | [Keyword Planner](https://datafor.dev/products/keyword-planner) |
 | 📊 **Tracking competitors' products** | Product lists, prices, sizes, stock and new arrivals from Bershka, Pull&Bear, Kiğılı, Migros, Macrocenter and other brand sites | [Price monitoring](https://datafor.dev/use-cases/price-monitoring) |
-| 🗂️ **Building on a specific site** | 2,500+ ready-made APIs across 900+ brand and country catalogs: fashion, retail, e-commerce, travel, automotive, EV charging, grocery | [Catalogs](https://github.com/Datafor-dev/catalogs) |
+| 🗂️ **Building on a specific site** | 2,500+ ready-made APIs across 1,100+ brand and country catalogs: fashion, retail, e-commerce, travel, automotive, EV charging, grocery | [Catalogs](https://github.com/Datafor-dev/catalogs) |
 | 🖼️ **Showing company logos** | Any company's logo from its domain or name, as an image URL for an `<img>` tag, at no credit cost | [Logo API](https://datafor.dev/products/logo-api) |
 
 ## What runs today
@@ -48,10 +48,12 @@ Ask in plain language through the MCP server, or call one REST endpoint from you
 | **Keyword data** | Google Ads Keyword Planner numbers and autocomplete suggestions, one or two levels deep |
 | **Any page to JSON** | Only the fields you name, as JSON, from any public page, every item on the page included |
 | **Any page to Markdown** | Clean Markdown without menus and footers, HTML, links, images, the page's own structured data or a screenshot, from a chosen country or as a phone |
-| **Marketplaces** | Amazon in 23 countries (search, category, product detail, seller offers); Trendyol search, stores, seller offers and reviews |
-| **Stores and brands** | Bershka, Pull&Bear, Stradivarius, Massimo Dutti, Oysho and Lefties by country; Kiğılı, Ramsey, JB Hi-Fi and other brand stores; Migros, Macrocenter, Tazedirekt, Mion and Petimo |
-| **Car prices** | New-car price lists, models and campaigns from 29 brands' own sites (Ford, Toyota, Volkswagen, Skoda, Hyundai, Renault, Tesla, BMW…), country by country |
-| **EV charging** | Charging stations, live availability and tariffs from 18 operators (Enyakıt, Astor, Trugo, Powerdot, Electra, Ionity, Allego…) |
+| **Marketplaces** | Amazon in 23 countries (search, category, product detail, seller offers); Trendyol search, stores, seller offers and reviews; Hepsiburada; Akakçe prices and brochures |
+| **Stores and brands** | Inditex brands and Mango by country; 135 Shopify stores; Akinon, Ticimax, SAP Commerce and Magento stores (Koton, Lacoste, English Home, Koçtaş, Rossmann…); Migros, Şok, Sharaf DG, Xcite and more |
+| **Food delivery** | Domino's, Trendyol Go Yemek and Yemeksepeti: restaurants near a location, menus, reviews and campaigns |
+| **Jobs and companies** | LinkedIn job search, job postings, company pages and public posts |
+| **Car prices** | New-car price lists, models and campaigns from 29 brands' own sites (Ford, Toyota, Volkswagen, Skoda, Hyundai, Renault, Tesla, BMW…), country by country; used-car ads in Qatar and dealer models in Kuwait |
+| **EV charging** | Charging stations, live availability and tariffs from 19 operators (Tesla Superchargers in 53 countries, Enyakıt, Astor, Trugo, Powerdot, Electra, Ionity, Allego…) |
 | **Brand catalogs** | Live catalogs run today; every other catalog is on the roadmap and built in order of demand. [Ask for one](https://datafor.dev/contact). |
 | **Logo API** | Logos by domain, URL or company name, cached and resized |
 | **MCP server** | Remote server with OAuth for Claude, ChatGPT, Cursor, VS Code and any MCP client, with credit approval before spending |

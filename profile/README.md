@@ -34,7 +34,7 @@ Ask in plain language through the MCP server, or call one REST endpoint from you
 |---|---|---|
 | 🔎 **An SEO analyst** | Live Google rankings by country, shopping ads and product cards, long-tail keyword ideas from autocomplete | [SERP API](https://datafor.dev/products/serp-api) |
 | 📣 **A digital marketer** | Competitor pages as clean Markdown, keyword demand by market, what Google shows for your topics | [Market research](https://datafor.dev/use-cases/market-research) |
-| 🛒 **A marketplace seller** on Amazon or Trendyol | Search results with prices and ratings, every seller's price for a product, a store's full product list | [Trendyol API](https://datafor.dev/products/trendyol-api) · [Amazon API](https://datafor.dev/products/amazon-tr-api) |
+| 🛒 **A marketplace seller** on Amazon or Trendyol | Search results with prices and ratings, every seller's price for a product, a store's full product list | [Trendyol API](https://datafor.dev/products/trendyol-api) · [Amazon API](https://datafor.dev/products/amazon-api) |
 | 🎯 **A Google Ads advertiser** | Keyword Planner volumes, competition, CPC bid ranges and 12-month trends without an Ads account | [Keyword Planner](https://datafor.dev/products/keyword-planner) |
 | 📊 **Tracking competitors' products** | Product lists, prices, sizes, stock and new arrivals from Bershka, Pull&Bear, Kiğılı, Migros, Macrocenter and other brand sites | [Price monitoring](https://datafor.dev/use-cases/price-monitoring) |
 | 🗂️ **Building on a specific site** | 2,500+ ready-made APIs across 900+ brand and country catalogs: fashion, retail, e-commerce, travel, automotive, EV charging, grocery | [Catalogs](https://github.com/Datafor-dev/catalogs) |
@@ -46,7 +46,8 @@ Ask in plain language through the MCP server, or call one REST endpoint from you
 |---|---|
 | **Google SERP** | Organic results, shopping ads and product cards as JSON, by country and language |
 | **Keyword data** | Google Ads Keyword Planner numbers and autocomplete suggestions, one or two levels deep |
-| **Any page to Markdown** | Clean Markdown or HTML, links, images or a screenshot, from a chosen country or as a phone |
+| **Any page to JSON** | Only the fields you name, as JSON, from any public page, every item on the page included |
+| **Any page to Markdown** | Clean Markdown without menus and footers, HTML, links, images, the page's own structured data or a screenshot, from a chosen country or as a phone |
 | **Marketplaces** | Amazon in 23 countries (search, category, product detail, seller offers); Trendyol search, stores, seller offers and reviews |
 | **Stores and brands** | Bershka, Pull&Bear, Stradivarius, Massimo Dutti, Oysho and Lefties by country; Kiğılı, Ramsey, JB Hi-Fi and other brand stores; Migros, Macrocenter, Tazedirekt, Mion and Petimo |
 | **Car prices** | New-car price lists, models and campaigns from 29 brands' own sites (Ford, Toyota, Volkswagen, Skoda, Hyundai, Renault, Tesla, BMW…), country by country |
@@ -61,7 +62,7 @@ Ask in plain language through the MCP server, or call one REST endpoint from you
 |---|---|
 | [**datafor-mcp**](https://github.com/Datafor-dev/datafor-mcp) | The official MCP server. Connect `https://mcp.datafor.dev/mcp`, or run `npx -y datafor-mcp` with an API key |
 | [**datafor-sdk**](https://github.com/Datafor-dev/datafor-sdk) | Official TypeScript and Python SDKs and the `datafor` command line, generated from the API's OpenAPI spec |
-| [**skills**](https://github.com/Datafor-dev/skills) | Agent skills for SEO research, competitor pages, marketplace sellers, Google Ads keyword plans and product tracking. Install as a Claude Code plugin: `/plugin marketplace add Datafor-dev/skills` |
+| [**skills**](https://github.com/Datafor-dev/skills) | Agent skills for SEO research, competitor pages, marketplace sellers, Google Ads keyword plans, product tracking and page data extraction. Install as a Claude Code plugin: `/plugin marketplace add Datafor-dev/skills` |
 | [**catalogs**](https://github.com/Datafor-dev/catalogs) | Every catalog and API, what is live today and what is on the roadmap, as a list and as JSON |
 
 ## Quick start

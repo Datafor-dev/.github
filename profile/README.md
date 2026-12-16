@@ -7,10 +7,10 @@
   </a>
 </p>
 
-<h3 align="center">Stop writing scrapers. 2,500+ are ready for your agent.</h3>
+<h3 align="center">Clean web data back.</h3>
 
 <p align="center">
-  datafor.dev is a web data API and MCP server for AI agents: 2,500+ ready-made scrapers, search results and keyword data behind one API key.
+  datafor.dev gives AI agents clean data back from the web: fixed JSON fields from tested code, with no page noise and no model guessing.
 </p>
 
 <p align="center">
@@ -22,9 +22,11 @@
 
 ---
 
+Web data API & MCP server for AI agents: thousands of ready-made scrapers, any URL as clean Markdown, search results and keyword data behind one API key. Up to 46x fewer tokens than sending the page to an LLM, and the same record every time.
+
 ## Why datafor.dev
 
-Generic extraction tools try to read any page with one model, and proxy providers return raw HTML that you still have to parse. datafor.dev provides site-specific scrapers with fixed schemas, so an agent gets the same fields every time.
+An agent that reads a page through an LLM pays for the whole page to get a few fields, and the answer can change from run to run. A datafor.dev scraper is tested code for one website: no model runs, so the agent gets the same fields every time and reads only the data. JSON from a page we have no scraper for does use a model.
 
 Ask in plain language through the MCP server, or call one REST endpoint from your code. Only requests that return data are billed, and failed requests are refunded automatically.
 
@@ -32,13 +34,13 @@ Ask in plain language through the MCP server, or call one REST endpoint from you
 
 | You are… | What you get | Start with |
 |---|---|---|
-| 🔎 **An SEO analyst** | Live Google rankings by country, shopping ads and product cards, long-tail keyword ideas from autocomplete | [SERP API](https://datafor.dev/products/serp-api) |
-| 📣 **A digital marketer** | Competitor pages as clean Markdown, keyword demand by market, what Google shows for your topics | [Market research](https://datafor.dev/use-cases/market-research) |
-| 🛒 **A marketplace seller** on Amazon or Trendyol | Search results with prices and ratings, every seller's price for a product, a store's full product list | [Trendyol API](https://datafor.dev/products/trendyol-api) · [Amazon API](https://datafor.dev/products/amazon-api) |
-| 🎯 **A Google Ads advertiser** | Keyword Planner volumes, competition, CPC bid ranges and 12-month trends without an Ads account | [Keyword Planner](https://datafor.dev/products/keyword-planner) |
-| 📊 **Tracking competitors' products** | Product lists, prices, sizes, stock and new arrivals from Bershka, Pull&Bear, Kiğılı, Migros, Macrocenter and other brand sites | [Price monitoring](https://datafor.dev/use-cases/price-monitoring) |
-| 🗂️ **Building on a specific site** | 2,500+ ready-made APIs across 1,100+ brand and country catalogs: fashion, retail, e-commerce, travel, automotive, EV charging, grocery | [Catalogs](https://github.com/Datafor-dev/catalogs) |
-| 🖼️ **Showing company logos** | Any company's logo from its domain or name, as an image URL for an `<img>` tag, at no credit cost | [Logo API](https://datafor.dev/products/logo-api) |
+| **An SEO analyst** | Live Google rankings by country, shopping ads and product cards, long-tail keyword ideas from autocomplete | [SERP API](https://datafor.dev/products/serp-api) |
+| **A digital marketer** | Competitor pages as clean Markdown, keyword demand by market, what Google shows for your topics | [Market research](https://datafor.dev/use-cases/market-research) |
+| **A marketplace seller** on Amazon or Trendyol | Search results with prices and ratings, every seller's price for a product, a store's full product list | [Trendyol API](https://datafor.dev/products/trendyol-api) · [Amazon API](https://datafor.dev/products/amazon-api) |
+| **A Google Ads advertiser** | Keyword Planner volumes, competition, CPC bid ranges and 12-month trends without an Ads account | [Keyword Planner](https://datafor.dev/products/keyword-planner) |
+| **Tracking competitors' products** | Product lists, prices, sizes, stock and new arrivals from Bershka, Pull&Bear, Kiğılı, Migros, Macrocenter and other brand sites | [Price monitoring](https://datafor.dev/use-cases/price-monitoring) |
+| **Building on a specific site** | Thousands of ready-made APIs by brand and country: fashion, retail, e-commerce, travel, automotive, EV charging, grocery | [Catalogs](https://github.com/Datafor-dev/catalogs) |
+| **Showing company logos** | Any company's logo from its domain or name, as an image URL for an `<img>` tag, at no credit cost | [Logo API](https://datafor.dev/products/logo-api) |
 
 ## What runs today
 
@@ -86,7 +88,7 @@ curl https://api.datafor.dev/v1/run \
 
 ## Pricing
 
-Free plan, no credit card. Paid plans start at $20/month for 10,000 credits. Failed requests are refunded automatically. [See plans](https://datafor.dev/pricing)
+Free plan: 1,000 credits at sign-up, then 150 every month, no credit card. Paid plans start at $20/month for 15,000 credits. Failed requests are refunded automatically. [See plans](https://datafor.dev/pricing)
 
 ---
 

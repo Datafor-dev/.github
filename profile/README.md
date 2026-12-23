@@ -52,6 +52,7 @@ Ask in plain language through the MCP server, or call one REST endpoint from you
 | **Any page to Markdown** | Clean Markdown without menus and footers, HTML, links, images, the page's own structured data or a screenshot, from a chosen country or as a phone |
 | **Marketplaces** | Amazon in 23 countries (search, category, product detail, seller offers); Trendyol search, stores, seller offers and reviews; Hepsiburada; Akakçe prices and brochures |
 | **Stores and brands** | Inditex brands and Mango by country; 135 Shopify stores; Akinon, Ticimax, SAP Commerce and Magento stores (Koton, Lacoste, English Home, Koçtaş, Rossmann…); Migros, Şok, Sharaf DG, Xcite and more |
+| **Hotels** | Booking.com in every country: hotels in a city with prices for your dates, one hotel's price and price calendar, reviews, room types and every hotel of a country |
 | **Food delivery** | Domino's, Trendyol Go Yemek and Yemeksepeti: restaurants near a location, menus, reviews and campaigns |
 | **Jobs and companies** | LinkedIn job search, job postings, company pages and public posts |
 | **Car prices** | New-car price lists, models and campaigns from 29 brands' own sites (Ford, Toyota, Volkswagen, Skoda, Hyundai, Renault, Tesla, BMW…), country by country; used-car ads in Qatar and dealer models in Kuwait |

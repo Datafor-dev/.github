@@ -50,7 +50,7 @@ Ask in plain language through the MCP server, or call one REST endpoint from you
 | **Keyword data** | Google Ads Keyword Planner numbers and autocomplete suggestions, one or two levels deep |
 | **Any page to JSON** | Only the fields you name, as JSON, from any public page, every item on the page included |
 | **Any page to Markdown** | Clean Markdown without menus and footers, HTML, links, images, the page's own structured data or a screenshot, from a chosen country or as a phone |
-| **Marketplaces** | Amazon in 23 countries (search, category, product detail, seller offers); Trendyol search, stores, seller offers and reviews; Hepsiburada; Akakçe prices and brochures |
+| **Marketplaces** | Amazon in 23 countries (search, category, product detail, seller offers); Trendyol search, stores, seller offers and reviews; Hepsiburada, Idefix, N11, Pazarama and MediaMarkt Turkey (products, prices, stock); Akakçe prices and brochures |
 | **Stores and brands** | Inditex brands and Mango by country; 135 Shopify stores; Akinon, Ticimax, SAP Commerce and Magento stores (Koton, Lacoste, English Home, Koçtaş, Rossmann…); Migros, Şok, Sharaf DG, Xcite and more |
 | **Hotels** | Booking.com in every country: hotels in a city with prices for your dates, one hotel's price and price calendar, reviews, room types and every hotel of a country |
 | **Food delivery** | Domino's, Trendyol Go Yemek and Yemeksepeti: restaurants near a location, menus, reviews and campaigns |
